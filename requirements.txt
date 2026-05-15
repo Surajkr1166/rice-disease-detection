@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchvision
+albumentations
+opencv-python-headless
+pillow
+numpy
+python-multipart
