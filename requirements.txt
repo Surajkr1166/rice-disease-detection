@@ -1,5 +1,4 @@
-fastapi
-uvicorn
+gradio
 torch
 torchvision
 albumentations
